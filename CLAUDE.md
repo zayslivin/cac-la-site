@@ -35,7 +35,7 @@ file updated when the site's structure, design system, or conventions change.
 /images/gallery/<venue>/ past-event galleries
 /_templates/          reusable HTML section snippets (NOT published — "_" ignored by Pages/Jekyll)
 ```
-- **Events** (slugs): `creative-day` (**the live one** — Dec 19), `the-statement` (**PAST** — Nov 14, retired 2026-11-16), `the-pink-issue`
+- **Events** (slugs): `ecdysis` (**the next one** — Jan 23, 2027; $115/$75, RSVP open), `creative-day` (**PAST** — Dec 19, retired 2026-12-27), `the-statement` (**PAST** — Nov 14, retired 2026-11-16), `the-pink-issue`
   (**PAST** — Sept 19, retired), `studio-sets-social` (**PAST** — Aug 29, retired to a recap page), `the-creative-collective`
   (**CANCELLED** — pages kept as cancellation notices), `poolside-summer-social`,
   `artists-and-muses` (legacy redirect stubs → TCC), `modinochi-ii` (**PAST** — June 20 Orange County, retired 2026-10-29).
@@ -59,7 +59,7 @@ file updated when the site's structure, design system, or conventions change.
   `--gold-bright` / `--gold-deep`, never a hardcoded hex. So an event that needs its own accent
   redefines just those 3 tokens in a page-level `<style>` block — it cascades to eyebrows,
   buttons, hovers and `.capacity`, and stays document-scoped. `the-pink-issue` does this
-  (`#ee3d96` / `#ff6ab4` / `#c2186f`); `the-statement` uses red (`#f03a3a` / `#ff5a52` / `#c0141c`); `creative-day` uses rain-room blue (`#5c7cfa` / `#86a0ff` / `#3a3fbf`). Check contrast when swapping: the accent is used as
+  (`#ee3d96` / `#ff6ab4` / `#c2186f`); `the-statement` uses red (`#f03a3a` / `#ff5a52` / `#c0141c`); `creative-day` uses rain-room blue (`#5c7cfa` / `#86a0ff` / `#3a3fbf`); `ecdysis` uses scale grey-green (`#9db39a` / `#c2d3bd` / `#4a5f4c`). Check contrast when swapping: the accent is used as
   button *background* behind ink text AND as text on both ink and cream.
 - **Gallery masonry**: `.gallery-grid` (4 cols desktop / 3 tablet / 2 mobile, 220px rows) +
   `.gallery-cell` (background-image, `data-label` shows on hover in gold) + `.gallery-cell.tall`
@@ -202,6 +202,27 @@ Zay earns a share of ticket revenue, so **paid RSVPs are the north-star metric**
   site (it was publicly served until 2026-10-29). The GitHub repo itself is still public.
 
 ## Change log
+### 2026-12-27 — Ecdysis (Jan 23, 2027) added; Creative Day retired
+- New `events/ecdysis/` + `checkout/` + `confirmed/`. **Ecdysis: The Art of Shedding** (Zay first
+  called it "Snakes"; the flyer named it). Sat **Jan 23, 2027, 12–3 PM**, **35 creatives**,
+  "Featuring GuViva" = fashion designer label **@guviva.us** (styled looks at a past room); their exact
+  role is unconfirmed, so copy only says "featuring". Studio is **@studio__ism**, unnamed on the site
+  (address after RSVP). **Photographers & videographers $115 (20 spots), models $75 (15 spots); live snakes confirmed** (Zay, 2026-12-27).
+  RSVP is open.
+- **Stripe (live)**: photographer/videographer $115 `plink_1UrJjtFqKR455jnL6GlvY2ld`
+  (`buy.stripe.com/14AfZh3EFaDrbN258DgjC0i`, `prod_Vt5vKVutzLwnSb`, cap **20**), model $75
+  `plink_1UrJjuFqKR455jnLyhledGm1` (`buy.stripe.com/fZu14n0st12R3gw30vgjC0j`, `prod_Vt5vumif0jxKkG`,
+  cap **15**). **One ticket per checkout**, so the caps are exact. **Promo codes are off** on both
+  links. One 99%-off code in Stripe is **Zay's own personal code** (confirmed 2026-12-27): leave it active.
+- **Make** `5540298` renamed "Ecdysis — payment confirmation email", filter on the two links above, tag
+  `ecdysis-rsvp`. The email says the address follows later: **send it before event day.**
+- Images (`images/events/ecdysis/`): `flyer.jpg` (og:image, events card, spinnable "The Cover", placed
+  right after the Concept); six sets cropped from Zay's studio collages (~500px panels, Real-ESRGAN ×4
+  → 1200px); `hero.jpg` = studio. A flyer-face hero was tried and dropped: the nav covers the eyes and
+  the title lands on the lips.
+- **Creative Day retired** per the recipe: archive row **12**, `gallery/#creativeday` placeholder (no
+  photos supplied yet). Final Stripe count **9 checkouts
+  (5 photographer, 4 model)**; both links **deactivated**. Beehiiv had 0 scheduled posts.
 ### 2026-11-18 — Contact + Venues forms fixed (were fake)
 - Both forms used to show "Sent" and send nothing. Now submit opens a pre-filled email to
   **hello@createconnectla.com** (mailto; subject + labelled fields) with an "Open email" button

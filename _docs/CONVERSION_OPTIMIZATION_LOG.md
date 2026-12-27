@@ -14,6 +14,18 @@ data per event plus qualitative feedback.
 
 ---
 
+## 2026-12-27 — Ecdysis (Jan 23) opened for RSVP; Creative Day retired
+- **Category:** B → D. **Pages:** `events/ecdysis/` (+ checkout), home hero, events list, all RSVP links.
+- **Problem:** Creative Day (Dec 19) had passed but every RSVP button still sold it.
+- **Change:** All RSVP links go to Ecdysis: $115 photographer/videographer (cap 20), $75 model (cap 15).
+  One ticket per checkout so the caps are exact. Live snakes disclosed on the page, the checkout, the
+  Stripe page and the confirmation email. Promo-code box off.
+- **Evidence:** No live research done for this change; it follows the existing site patterns.
+- **Tested:** Headless Chromium, 8 pages at 1280 and 390px. No real purchase was made, so the
+  confirmation email is untested end to end.
+- **Baseline:** Creative Day ended at 9 checkouts (5 photographer, 4 model); The Statement had 6.
+- **Measure:** Stripe checkouts per week vs Creative Day.
+
 ## 2026-10-29 — Retired the stale Orange County page; content visible without JS
 - **Category:** A → D. **Pages:** `events/modinochi-ii/` (+ checkout), 30 pages with `.fade-in`.
 - **Problem:** A June 20 event page still read "InStock", "8 of 30 remaining", "RSVP closes when
