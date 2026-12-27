@@ -212,8 +212,8 @@ Zay earns a share of ticket revenue, so **paid RSVPs are the north-star metric**
 - **Stripe (live)**: photographer/videographer $115 `plink_1UrJjtFqKR455jnL6GlvY2ld`
   (`buy.stripe.com/14AfZh3EFaDrbN258DgjC0i`, `prod_Vt5vKVutzLwnSb`, cap **20**), model $75
   `plink_1UrJjuFqKR455jnLyhledGm1` (`buy.stripe.com/fZu14n0st12R3gw30vgjC0j`, `prod_Vt5vumif0jxKkG`,
-  cap **15**). **One ticket per checkout**, so the caps are exact. **Promo codes are off**: `ARIS121` is an
-  active 99%-off "CCLA TEST" code with no limit (17 uses). Don't turn promo codes back on while it is live.
+  cap **15**). **One ticket per checkout**, so the caps are exact. **Promo codes are off** on both
+  links. One 99%-off code in Stripe is **Zay's own personal code** (confirmed 2026-12-27): leave it active.
 - **Make** `5540298` renamed "Ecdysis — payment confirmation email", filter on the two links above, tag
   `ecdysis-rsvp`. The email says the address follows later: **send it before event day.**
 - Images (`images/events/ecdysis/`): `flyer.jpg` (og:image, events card, spinnable "The Cover", placed

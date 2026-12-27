@@ -19,7 +19,7 @@ data per event plus qualitative feedback.
 - **Problem:** Creative Day (Dec 19) had passed but every RSVP button still sold it.
 - **Change:** All RSVP links go to Ecdysis: $115 photographer/videographer (cap 20), $75 model (cap 15).
   One ticket per checkout so the caps are exact. Live snakes disclosed on the page, the checkout, the
-  Stripe page and the confirmation email. Promo-code box off (an unlimited 99%-off test code is active).
+  Stripe page and the confirmation email. Promo-code box off.
 - **Evidence:** No live research done for this change; it follows the existing site patterns.
 - **Tested:** Headless Chromium, 8 pages at 1280 and 390px. No real purchase was made, so the
   confirmation email is untested end to end.
