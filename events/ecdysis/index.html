@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Snakes — Create &amp; Connect LA · Date Announced Soon</title>
-<meta name="description" content="The next Create &amp; Connect room: models, photographers and videographers in a multi-set Los Angeles studio with foliage, skylight and Parisian sets. Date announced soon." />
+<title>Ecdysis — Create &amp; Connect LA · January 23</title>
+<meta name="description" content="Ecdysis: The Art of Shedding. 35 creatives in a multi-set Los Angeles studio, featuring designer GuViva. Saturday January 23, 2027, 12–3 PM." />
 <link rel="icon" type="image/svg+xml" href="../../favicon.svg">
-<meta property="og:title" content="Snakes — Create & Connect LA" />
-<meta property="og:description" content="The next Create &amp; Connect room: models, photographers and videographers in a multi-set Los Angeles studio with foliage, skylight and Parisian sets. Date announced soon." />
-<meta property="og:image" content="https://createconnectla.com/images/events/snakes/share.jpg" />
-<meta property="og:url" content="https://createconnectla.com/events/snakes/" />
+<meta property="og:title" content="Ecdysis: The Art of Shedding — Create & Connect LA" />
+<meta property="og:description" content="Ecdysis: The Art of Shedding. 35 creatives in a multi-set Los Angeles studio, featuring designer GuViva. Saturday January 23, 2027, 12–3 PM." />
+<meta property="og:image" content="https://createconnectla.com/images/events/ecdysis/flyer.jpg" />
+<meta property="og:url" content="https://createconnectla.com/events/ecdysis/" />
 <meta property="og:type" content="event" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#0a0a0a">
@@ -19,22 +19,22 @@
 <link rel="stylesheet" href="../../styles.css">
 <noscript><style>.fade-in,.what-to-expect.fade-in>*,.stats.fade-in>*{opacity:1!important;transform:none!important}</style></noscript>
 <style>
-  /* ---- Snakes: accent override, scoped to this event only ----
-     Snake green, matched to the studio's foliage set. Contrast checked:
-     #7fb04f on ink = 7.8:1 (also ink text on a green button),
-     #3f6a25 on cream = 5.6:1 — both pass WCAG AA. */
+  /* ---- Ecdysis: accent override, scoped to this event only ----
+     Scale grey-green, taken from the flyer. Contrast checked:
+     #9db39a on ink = 8.8:1 (also ink text on a green button),
+     #4a5f4c on cream = 6.1:1 — both pass WCAG AA. */
   :root {
-    --gold: #7fb04f;
-    --gold-bright: #9fd069;
-    --gold-deep: #3f6a25;
+    --gold: #9db39a;
+    --gold-bright: #c2d3bd;
+    --gold-deep: #4a5f4c;
   }
   /* The hero photo is bright sand edge to edge, so deepen the scrim. */
   .event-detail-hero::before {
-    background: linear-gradient(180deg, rgba(10,10,10,0.4) 0%, rgba(10,10,10,0.42) 45%, rgba(10,10,10,0.88) 100%);
+    background: linear-gradient(180deg, rgba(10,10,10,0.4) 0%, rgba(10,10,10,0.5) 45%, rgba(10,10,10,0.9) 100%);
   }
-  .sn-mood { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
-  .sn-mood img { display:block; width:100%; height:auto; border-radius:14px; }
-  @media (max-width:800px) { .sn-mood { grid-template-columns:1fr; gap:36px; } }
+  /* Ghost button on a cream section: re-tone to ink. */
+  .flyer-flip.btn-pill.ghost { color: var(--ink); border-color: rgba(10,10,10,0.35); }
+  .flyer-flip.btn-pill.ghost:hover { background: var(--ink); border-color: var(--ink); color: var(--cream); }
   /* The Room: real photos of the studio's sets */
   .sn-room { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
   .sn-room figure { margin:0; position:relative; border-radius:14px; overflow:hidden; background:var(--ink); aspect-ratio:3/2; }
@@ -52,7 +52,34 @@
   .past-rooms-strip .gallery-cell { aspect-ratio:3/4; height:auto; grid-row:auto; }
   @media (max-width:700px) { .past-rooms-strip { grid-template-columns:repeat(2,1fr); } }
 </style>
-<!-- Event schema (JSON-LD) goes here once the date is set: Google requires startDate. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "Create & Connect — Ecdysis: The Art of Shedding",
+  "startDate": "2027-01-23T12:00-08:00",
+  "endDate": "2027-01-23T15:00-08:00",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "location": {
+    "@type": "Place",
+    "name": "Multi-Set Studio",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Los Angeles",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+    }
+  },
+  "image": ["https://createconnectla.com/images/events/ecdysis/flyer.jpg"],
+  "description": "The Art of Shedding: 35 creatives in a multi-set Los Angeles studio, featuring designer GuViva.",
+  "organizer": {
+    "@type": "Organization",
+    "name": "Create & Connect LA",
+    "url": "https://createconnectla.com/"
+  }
+}
+</script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d6cb5e51b2c440719c55f7ca0f3ac260"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
@@ -71,7 +98,7 @@
       <li><a href="../../book-a-shoot/">Book a Shoot</a></li>
       <li><a href="../../about/">About</a></li>
       <li><a href="../../contact/">Contact</a></li>
-      <li><a href="https://createconnectla.com/events/snakes/checkout/" target="_blank" rel="noopener" class="btn-pill">RSVP <span class="arrow">→</span></a></li>
+      <li><a href="https://createconnectla.com/events/ecdysis/checkout/" target="_blank" rel="noopener" class="btn-pill">RSVP <span class="arrow">→</span></a></li>
     </ul>
     <button class="hamburger" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -89,96 +116,80 @@
     <li><a href="../../contact/">Contact</a></li>
   </ul>
   <div class="secondary">
-    <a href="https://createconnectla.com/events/snakes/checkout/" target="_blank" rel="noopener">RSVP →</a>
+    <a href="https://createconnectla.com/events/ecdysis/checkout/" target="_blank" rel="noopener">RSVP →</a>
     <a href="#subscribe">Get the free guide →</a>
     <a href="https://instagram.com/createconnect.la" target="_blank" rel="noopener">@createconnect.la →</a>
   </div>
 </div>
 
 <!-- =========== EVENT HERO =========== -->
-<header class="event-detail-hero" style="background-image:url('../../images/events/snakes/hero.jpg');">
+<header class="event-detail-hero" style="background-image:url('../../images/events/ecdysis/hero.jpg');">
   <div class="container">
-    <div class="eyebrow" style="color:var(--cream);">Next Room · Date Announced Soon · Los Angeles</div>
-    <h1><em style="font-style:italic;color:var(--gold-bright);">Snakes</em></h1>
-    <a href="#subscribe" class="btn-pill lg">Get the date first <span class="arrow">→</span></a>
+    <div class="eyebrow" style="color:var(--cream);">Saturday · January 23 · Los Angeles</div>
+    <h1><em style="font-style:italic;color:var(--gold-bright);">Ecdysis</em></h1>
+    <p class="body-serif" style="color:var(--cream);font-style:italic;font-size:24px;margin:-6px 0 26px;">The Art of Shedding</p>
+    <a href="#subscribe" class="btn-pill lg">Get first access <span class="arrow">→</span></a>
   </div>
 </header>
 
 <div class="event-detail-strip">
   <div class="meta-group">
-    <div class="meta">When<strong>Date announced soon</strong></div>
+    <div class="meta">When<strong>Saturday, January 23 · 12 PM–3 PM</strong></div>
     <div class="meta">Where<strong>Multi-set studio, LA (address after RSVP)</strong></div>
-    <div class="meta">Price<strong>Announced with the date</strong></div>
-    <div class="meta">Status<strong class="capacity">RSVP opens soon</strong></div>
+    <div class="meta">Price<strong>Announced soon</strong></div>
+    <div class="meta">Spots<strong class="capacity">35 creatives · RSVP opens soon</strong></div>
   </div>
-  <a href="#subscribe" class="btn-pill ink">Get the date first <span class="arrow">→</span></a>
+  <a href="#subscribe" class="btn-pill ink">Get first access <span class="arrow">→</span></a>
 </div>
 
 <!-- =========== THE CONCEPT =========== -->
 <section class="event-section">
   <div class="container-narrow">
     <div class="eyebrow">The Concept</div>
-    <h2 class="section-title fade-in" style="margin:18px 0 32px;">Stone, color<br>&amp; overgrowth.</h2>
+    <h2 class="section-title fade-in" style="margin:18px 0 32px;">Begin the year<br>with intention.</h2>
     <p class="lede fade-in" style="margin-bottom:32px;">
-      Snakes is our next room: models, photographers and videographers in a Los Angeles
-      studio built like a small ruin, with sand-colored walls, stepped platforms, arches
-      and a garden growing up a painted green wall.
+      Ecdysis is the moment a snake sheds its skin. We're opening 2027 with that idea:
+      drop the version of your work you've outgrown, and make room for who you're becoming.
     </p>
     <p class="body-serif fade-in">
-      Every doorway frames another set, so one spot on the floor can give you three
-      different backgrounds. The date, times and tickets are announced soon, and the
-      email list hears first.
+      Thirty-five models, photographers and videographers, featuring fashion designer
+      <a href="https://instagram.com/guviva.us" target="_blank" rel="noopener" style="color:var(--gold);">GuViva</a>,
+      in a Los Angeles studio built like a small ruin: sand-colored walls, stepped platforms,
+      arches and a garden growing up a painted green wall.
     </p>
     <div class="fade-in" style="text-align:center;margin-top:44px;">
-      <a href="#subscribe" class="btn-pill lg">Get the date first <span class="arrow">→</span></a>
+      <a href="#subscribe" class="btn-pill lg">Get first access <span class="arrow">→</span></a>
     </div>
   </div>
 </section>
 
-<!-- =========== THE ROOM =========== -->
+<!-- =========== THE COVER =========== -->
 <section class="event-section cream">
-  <div class="container-narrow">
-    <div class="eyebrow">The Room</div>
-    <h2 class="section-title fade-in" style="margin:18px 0 20px;">One studio.<br>Every set changes color.</h2>
-    <p class="body-serif fade-in" style="margin-bottom:44px;opacity:0.8;">
-      A foliage set, a textured skylight set, a Parisian room, and the platforms and arches
-      that connect them. Colored lights take the same wall from soft daylight tones to deep
-      red and violet.
+  <div class="container-narrow" style="text-align:center;">
+    <div class="eyebrow">The Cover</div>
+    <h2 class="section-title fade-in" style="margin:18px 0 24px;">January's room.</h2>
+    <p class="body-serif fade-in" style="margin-bottom:40px;max-width:620px;margin-left:auto;margin-right:auto;opacity:0.85;">
+      Flip the cover for the details. The exact studio, address and parking
+      instructions go to confirmed attendees by email before event day.
     </p>
-    <div class="sn-room fade-in">
-      <figure>
-        <img src="../../images/events/snakes/foliage.jpg" width="1200" height="1020" loading="lazy"
-             alt="Flowers and trailing greenery against a painted green and yellow wall" />
-        <figcaption>The Foliage Set</figcaption>
-      </figure>
-      <figure>
-        <img src="../../images/events/snakes/foliage-red.jpg" width="1200" height="1096" loading="lazy"
-             alt="The foliage set lit in red, magenta and blue" />
-        <figcaption>Foliage, After Dark</figcaption>
-      </figure>
-      <figure>
-        <img src="../../images/events/snakes/parisian-room.jpg" width="1200" height="776" loading="lazy"
-             alt="White paneled room with columns, a burgundy leather armchair, a gold floor mirror and a patterned rug" />
-        <figcaption>The Parisian Set</figcaption>
-      </figure>
-      <figure>
-        <img src="../../images/events/snakes/parisian-red.jpg" width="1200" height="786" loading="lazy"
-             alt="The Parisian set lit in red and pink, with the door between two columns standing open" />
-        <figcaption>Parisian, in Red</figcaption>
-      </figure>
-      <figure>
-        <img src="../../images/events/snakes/skylight.jpg" width="1200" height="867" loading="lazy"
-             alt="Textured plaster room with a glowing skylight, a cut-out window and a row of columns" />
-        <figcaption>The Skylight Set</figcaption>
-      </figure>
-      <figure>
-        <img src="../../images/events/snakes/columns.jpg" width="1200" height="873" loading="lazy"
-             alt="View through ribbed plaster and orange-lit columns toward the arches" />
-        <figcaption>The Columns</figcaption>
-      </figure>
-    </div>
-    <div class="fade-in" style="text-align:center;margin-top:48px;">
-      <a href="#subscribe" class="btn-pill ink lg">Hear when RSVP opens <span class="arrow">→</span></a>
+    <div class="flyer-stage fade-in">
+      <div class="flyer-card" id="flyerCard">
+        <div class="flyer-face front">
+          <img src="../../images/events/ecdysis/flyer.jpg"
+               alt="Ecdysis: The Art of Shedding flyer — January 23, 2027, 12–3 PM, 35 creatives, featuring GuViva. A dark-haired model with a black snake across one eye"
+               width="1320" height="1756" loading="lazy" />
+        </div>
+        <div class="flyer-face back" aria-hidden="true">
+          <div class="flyer-row"><span>When</span><strong>Saturday, January 23, 2027<br>12 PM–3 PM</strong></div>
+          <div class="flyer-row"><span>Where</span><strong>Multi-set studio<br>Los Angeles</strong></div>
+          <div class="flyer-row"><span>Featuring</span><strong>GuViva</strong></div>
+          <div class="flyer-row"><span>Spots</span><strong>35 creatives</strong></div>
+        </div>
+      </div>
+      <button type="button" class="flyer-flip btn-pill ghost" aria-pressed="false"
+              aria-label="Flip the flyer to see the event details">
+        Flip the cover <span class="arrow">→</span>
+      </button>
     </div>
   </div>
 </section>
@@ -213,23 +224,50 @@
   </div>
 </section>
 
-<!-- =========== THE MOOD (editorial shot in this studio; add photographer credit once confirmed) =========== -->
+<!-- =========== THE ROOM =========== -->
 <section class="event-section cream">
   <div class="container-narrow">
-    <div class="sn-mood">
-      <img class="fade-in" src="../../images/events/snakes/editorial.jpg" width="1320" height="1630" loading="lazy"
-           alt="Three models in black and white editorial looks posed on the studio's sand-colored platforms and in its window" />
-      <div>
-        <div class="eyebrow">The Mood</div>
-        <h2 class="section-title fade-in" style="margin:18px 0 24px;">Come with<br>a strong look.</h2>
-        <p class="body-serif fade-in" style="margin-bottom:18px;">
-          Sand walls are a quiet background, so shape, shine and contrast do the work.
-          Sharp tailoring, high-gloss texture and graphic prints all hold up here.
-        </p>
-        <p class="body-serif fade-in" style="font-size:15px;opacity:0.7;">
-          Reference editorial made in this studio, not at a Create &amp; Connect event.
-        </p>
-      </div>
+    <div class="eyebrow">The Room</div>
+    <h2 class="section-title fade-in" style="margin:18px 0 20px;">One studio.<br>Every set changes color.</h2>
+    <p class="body-serif fade-in" style="margin-bottom:44px;opacity:0.8;">
+      A foliage set, a textured skylight set, a Parisian room, and the platforms and arches
+      that connect them. Colored lights take the same wall from soft daylight tones to deep
+      red and violet.
+    </p>
+    <div class="sn-room fade-in">
+      <figure>
+        <img src="../../images/events/ecdysis/foliage.jpg" width="1200" height="1020" loading="lazy"
+             alt="Flowers and trailing greenery against a painted green and yellow wall" />
+        <figcaption>The Foliage Set</figcaption>
+      </figure>
+      <figure>
+        <img src="../../images/events/ecdysis/foliage-red.jpg" width="1200" height="1096" loading="lazy"
+             alt="The foliage set lit in red, magenta and blue" />
+        <figcaption>Foliage, After Dark</figcaption>
+      </figure>
+      <figure>
+        <img src="../../images/events/ecdysis/parisian-room.jpg" width="1200" height="776" loading="lazy"
+             alt="White paneled room with columns, a burgundy leather armchair, a gold floor mirror and a patterned rug" />
+        <figcaption>The Parisian Set</figcaption>
+      </figure>
+      <figure>
+        <img src="../../images/events/ecdysis/parisian-red.jpg" width="1200" height="786" loading="lazy"
+             alt="The Parisian set lit in red and pink, with the door between two columns standing open" />
+        <figcaption>Parisian, in Red</figcaption>
+      </figure>
+      <figure>
+        <img src="../../images/events/ecdysis/skylight.jpg" width="1200" height="867" loading="lazy"
+             alt="Textured plaster room with a glowing skylight, a cut-out window and a row of columns" />
+        <figcaption>The Skylight Set</figcaption>
+      </figure>
+      <figure>
+        <img src="../../images/events/ecdysis/columns.jpg" width="1200" height="873" loading="lazy"
+             alt="View through ribbed plaster and orange-lit columns toward the arches" />
+        <figcaption>The Columns</figcaption>
+      </figure>
+    </div>
+    <div class="fade-in" style="text-align:center;margin-top:48px;">
+      <a href="#subscribe" class="btn-pill ink lg">Hear when RSVP opens <span class="arrow">→</span></a>
     </div>
   </div>
 </section>
@@ -238,10 +276,10 @@
 <section class="event-section tight">
   <div class="container-narrow" style="text-align:center;">
     <div class="eyebrow">For Models</div>
-    <h3 class="sub fade-in" style="margin:14px 0 20px;">Models have their own ticket.</h3>
+    <h3 class="sub fade-in" style="margin:14px 0 20px;">Come as who you’re becoming.</h3>
     <p class="body-serif fade-in" style="margin-bottom:32px;max-width:560px;margin-left:auto;margin-right:auto;">
-      Start planning two to four looks now. Pricing and spots are announced with the
-      date, and the list hears before anyone else.
+      Start planning two to four looks now. Think second skin, scale, shine and layers
+      you can take off. Model tickets are announced soon, and the list hears first.
     </p>
     <a href="#subscribe" class="btn-pill">Tell me when it opens <span class="arrow">→</span></a>
   </div>
@@ -253,7 +291,7 @@
     <div class="eyebrow">Partner With Us</div>
     <h2 class="section-title fade-in" style="margin:18px 0 24px;">Brands, sponsors<br>&amp; vendors.</h2>
     <p class="body-serif fade-in" style="margin-bottom:32px;max-width:620px;margin-left:auto;margin-right:auto;">
-      Snakes is built to be sponsored, activated, and seen. If you're a brand,
+      Ecdysis is built to be sponsored, activated, and seen. If you're a brand,
       sponsor, or vendor who wants a presence at the event — a booth, an activation, product
       placement, or content — let's build it together.
     </p>
@@ -321,7 +359,7 @@
       </article>
     </div>
     <div style="text-align:center;margin-top:40px;">
-      <a href="#subscribe" class="btn-pill">Get the date first <span class="arrow">→</span></a>
+      <a href="#subscribe" class="btn-pill">Get first access <span class="arrow">→</span></a>
       <p style="margin-top:18px;font-size:13px;"><a href="../../testimonials/" style="color:var(--gold);">More from past attendees →</a></p>
     </div>
   </div>
@@ -335,15 +373,15 @@
     <div class="faq fade-in">
       <details class="faq-item">
         <summary>When is it?</summary>
-        <p>The date is being locked in now. Join the email list below and you'll hear as soon as it's announced.</p>
+        <p>Saturday, January 23, 2027, from 12 PM to 3 PM.</p>
       </details>
       <details class="faq-item">
         <summary>How much is it, and when can I RSVP?</summary>
-        <p>Pricing and the number of spots are announced together with the date, and RSVP opens then through our secure checkout.</p>
+        <p>Ticket prices are announced soon, and RSVP opens then through our secure checkout. The room is 35 creatives. Join the email list below to hear first.</p>
       </details>
       <details class="faq-item">
-        <summary>Who is it for?</summary>
-        <p>Models, photographers and videographers.</p>
+        <summary>Is there a theme?</summary>
+        <p>Ecdysis is the shedding of a snake’s skin. Looks with scale, shine, sheer layers or a second-skin fit suit it well. Models, photographers and videographers are all welcome.</p>
       </details>
       <details class="faq-item">
         <summary>Where is it?</summary>
@@ -364,18 +402,18 @@
 <!-- =========== FINAL CTA =========== -->
 <section class="cta-band">
   <div class="container-narrow">
-    <h2>Snakes.<br>Date announced soon.</h2>
-    <a href="#subscribe" class="btn-pill ink lg">Get the date first <span class="arrow">→</span></a>
+    <h2>35 spots.<br>Make room for who you’re becoming.</h2>
+    <a href="#subscribe" class="btn-pill ink lg">Get first access <span class="arrow">→</span></a>
   </div>
 </section>
 
 <!-- =========== EMAIL CAPTURE =========== -->
 <section class="email-capture" id="subscribe">
   <div class="container-narrow">
-    <div class="eyebrow">Snakes · Date announced soon</div>
-    <h2 class="section-title">Get the date<br><em style="font-family:'Cormorant Garamond';color:var(--gold);">before everyone</em> else.</h2>
+    <div class="eyebrow">Ecdysis · January 23</div>
+    <h2 class="section-title">Get access<br><em style="font-family:'Cormorant Garamond';color:var(--gold);">before everyone</em> else.</h2>
     <p class="body-serif">
-      Join the list and we’ll email you when the date and RSVP go live, plus our free guide on how to prepare for a Create &amp; Connect editorial event.
+      Join the list and we’ll email you when RSVP goes live, plus our free guide on how to prepare for a Create &amp; Connect editorial event.
     </p>
     <div class="email-embed">
       <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="e0353720-9779-4e4e-95bb-e47ae062e4ae"></script>
@@ -406,7 +444,7 @@
         <h4>Partner</h4>
         <ul>
           <li><a href="../../brands/">Brands</a></li>
-          <li><a href="https://createconnectla.com/events/snakes/checkout/" target="_blank" rel="noopener">RSVP</a></li>
+          <li><a href="https://createconnectla.com/events/ecdysis/checkout/" target="_blank" rel="noopener">RSVP</a></li>
           <li><a href="../../contact/">Contact</a></li>
           <li><a href="../../venues/">Venues</a></li>
         </ul>

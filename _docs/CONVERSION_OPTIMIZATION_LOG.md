@@ -14,12 +14,12 @@ data per event plus qualitative feedback.
 
 ---
 
-## 2026-12-27 — Next event announced before its date: capture emails, not payments
-- **Category:** B → D. **Pages:** `events/snakes/` (+ checkout), home hero, events list, all RSVP links.
-- **Problem:** Creative Day (Dec 19) had passed but every RSVP button still sold it. Snakes has no
-  date or price yet, so there is nothing to sell.
-- **Change:** Creative Day retired. All RSVP links go to Snakes, where the CTA is "Get the date first"
-  (Beehiiv form). No invented price, cap or deadline.
+## 2026-12-27 — Next event announced before its prices: capture emails, not payments
+- **Category:** B → D. **Pages:** `events/ecdysis/` (+ checkout), home hero, events list, all RSVP links.
+- **Problem:** Creative Day (Dec 19) had passed but every RSVP button still sold it. Ecdysis
+  (Jan 23) has no ticket prices yet, so there is nothing to sell.
+- **Change:** Creative Day retired. All RSVP links go to Ecdysis, where the CTA is "Get first access"
+  (Beehiiv form). No invented price or deadline.
 - **Evidence:** No live research done for this change; it follows the existing site patterns.
 - **Tested:** Headless Chromium, 8 pages at 1280 and 390px: no missing images, overflow or JS errors.
   The Beehiiv form can't load in the sandbox, so check it once live.

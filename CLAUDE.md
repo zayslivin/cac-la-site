@@ -35,7 +35,7 @@ file updated when the site's structure, design system, or conventions change.
 /images/gallery/<venue>/ past-event galleries
 /_templates/          reusable HTML section snippets (NOT published — "_" ignored by Pages/Jekyll)
 ```
-- **Events** (slugs): `snakes` (**the next one** — date/price TBA, RSVP not open), `creative-day` (**PAST** — Dec 19, retired 2026-12-27), `the-statement` (**PAST** — Nov 14, retired 2026-11-16), `the-pink-issue`
+- **Events** (slugs): `ecdysis` (**the next one** — Jan 23, 2027; prices TBA, RSVP not open), `creative-day` (**PAST** — Dec 19, retired 2026-12-27), `the-statement` (**PAST** — Nov 14, retired 2026-11-16), `the-pink-issue`
   (**PAST** — Sept 19, retired), `studio-sets-social` (**PAST** — Aug 29, retired to a recap page), `the-creative-collective`
   (**CANCELLED** — pages kept as cancellation notices), `poolside-summer-social`,
   `artists-and-muses` (legacy redirect stubs → TCC), `modinochi-ii` (**PAST** — June 20 Orange County, retired 2026-10-29).
@@ -59,7 +59,7 @@ file updated when the site's structure, design system, or conventions change.
   `--gold-bright` / `--gold-deep`, never a hardcoded hex. So an event that needs its own accent
   redefines just those 3 tokens in a page-level `<style>` block — it cascades to eyebrows,
   buttons, hovers and `.capacity`, and stays document-scoped. `the-pink-issue` does this
-  (`#ee3d96` / `#ff6ab4` / `#c2186f`); `the-statement` uses red (`#f03a3a` / `#ff5a52` / `#c0141c`); `creative-day` uses rain-room blue (`#5c7cfa` / `#86a0ff` / `#3a3fbf`); `snakes` uses green (`#7fb04f` / `#9fd069` / `#3f6a25`). Check contrast when swapping: the accent is used as
+  (`#ee3d96` / `#ff6ab4` / `#c2186f`); `the-statement` uses red (`#f03a3a` / `#ff5a52` / `#c0141c`); `creative-day` uses rain-room blue (`#5c7cfa` / `#86a0ff` / `#3a3fbf`); `ecdysis` uses scale grey-green (`#9db39a` / `#c2d3bd` / `#4a5f4c`). Check contrast when swapping: the accent is used as
   button *background* behind ink text AND as text on both ink and cream.
 - **Gallery masonry**: `.gallery-grid` (4 cols desktop / 3 tablet / 2 mobile, 220px rows) +
   `.gallery-cell` (background-image, `data-label` shows on hover in gold) + `.gallery-cell.tall`
@@ -202,21 +202,21 @@ Zay earns a share of ticket revenue, so **paid RSVPs are the north-star metric**
   site (it was publicly served until 2026-10-29). The GitHub repo itself is still public.
 
 ## Change log
-### 2026-12-27 — Snakes added (date TBA); Creative Day retired
-- New `events/snakes/` + `checkout/` + `confirmed/`. Studio is **@studio__ism** (LA); kept unnamed on
-  the site, like every other event (address after RSVP). Zay had not given **date, time, price, cap or
-  what "Snakes" means** (live snakes or styling), so the page claims none of them: CTAs go to
-  `#subscribe`, and `checkout/` is an "RSVP opens soon" panel with the Beehiiv form.
-- **To open RSVP:** fill the date/price/spots (hero, strip, concept, models, FAQ, final band, email
-  capture, `<title>`/meta, homepage hero card, `events/index.html` card, checkout + aside,
-  `confirmed/`, and "date announced soon" in the TCC, SSS, Poolside, Pink Issue, ModiNochi and
-  Creative Day trees); add JSON-LD `Event` (left out: Google requires `startDate`); restore tier cards
-  + "Before you pay" + "After you RSVP" from `creative-day/checkout/` at `f7b002d`; create 2 Stripe
-  links redirecting to `events/snakes/confirmed/`; repoint Make `5540298` (still on Creative Day).
-- Images (`images/events/snakes/`): six sets cropped from Zay's studio collages (~500px panels,
-  Real-ESRGAN ×4 → 1200px; caption panels skipped), `hero.jpg`, `share.jpg` (og:image, 1200×630; no
-  flyer yet, so no "The Cover"). `editorial.jpg` is someone else's editorial shot in that studio:
-  labelled as reference on the page, **photographer credit/permission unconfirmed**.
+### 2026-12-27 — Ecdysis (Jan 23, 2027) added; Creative Day retired
+- New `events/ecdysis/` + `checkout/` + `confirmed/`. **Ecdysis: The Art of Shedding** (Zay first
+  called it "Snakes"; the flyer named it). Sat **Jan 23, 2027, 12–3 PM**, **35 creatives**,
+  "Featuring GuViva" = fashion designer label **@guviva.us** (styled looks at a past room); their exact
+  role is unconfirmed, so copy only says "featuring". Studio is **@studio__ism**, unnamed on the site
+  (address after RSVP). **No prices given yet**, and no claim that live snakes will be there.
+- CTAs go to `#subscribe`; `checkout/` is an "RSVP opens soon" panel with the Beehiiv form.
+- **To open RSVP:** add prices (strip, models, FAQ, homepage card, `events/index.html` card, flyer
+  back, checkout + aside), switch `#subscribe` CTAs to checkout, add `offers` to the JSON-LD, restore
+  tier cards + "Before you pay" + "After you RSVP" from `creative-day/checkout/` at `f7b002d`, create
+  2 Stripe links redirecting to `events/ecdysis/confirmed/`, repoint Make `5540298` (still Creative Day).
+- Images (`images/events/ecdysis/`): `flyer.jpg` (og:image, events card, spinnable "The Cover", placed
+  right after the Concept); six sets cropped from Zay's studio collages (~500px panels, Real-ESRGAN ×4
+  → 1200px); `hero.jpg` = studio. A flyer-face hero was tried and dropped: the nav covers the eyes and
+  the title lands on the lips.
 - **Creative Day retired** per the recipe: archive row **12**, `gallery/#creativeday` placeholder (no
   photos supplied yet). **Its two Stripe links were NOT deactivated** (Stripe needed sign-in):
   `plink_1UcTR3FqKR455jnLzoKRRidG`, `plink_1UcTR7FqKR455jnLZt5O5ULd`. Beehiiv had 0 scheduled posts.
