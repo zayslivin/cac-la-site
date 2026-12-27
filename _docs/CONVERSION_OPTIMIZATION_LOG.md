@@ -14,10 +14,10 @@ data per event plus qualitative feedback.
 
 ---
 
-## 2026-12-27 — Next event announced before its prices: capture emails, not payments
+## 2026-12-27 — Next event announced before RSVP opens: capture emails, not payments
 - **Category:** B → D. **Pages:** `events/ecdysis/` (+ checkout), home hero, events list, all RSVP links.
 - **Problem:** Creative Day (Dec 19) had passed but every RSVP button still sold it. Ecdysis
-  (Jan 23) has no ticket prices yet, so there is nothing to sell.
+  (Jan 23) has prices ($115 / $75) but no Stripe links yet, so checkout cannot open.
 - **Change:** Creative Day retired. All RSVP links go to Ecdysis, where the CTA is "Get first access"
   (Beehiiv form). No invented price or deadline.
 - **Evidence:** No live research done for this change; it follows the existing site patterns.

@@ -35,7 +35,7 @@ file updated when the site's structure, design system, or conventions change.
 /images/gallery/<venue>/ past-event galleries
 /_templates/          reusable HTML section snippets (NOT published — "_" ignored by Pages/Jekyll)
 ```
-- **Events** (slugs): `ecdysis` (**the next one** — Jan 23, 2027; prices TBA, RSVP not open), `creative-day` (**PAST** — Dec 19, retired 2026-12-27), `the-statement` (**PAST** — Nov 14, retired 2026-11-16), `the-pink-issue`
+- **Events** (slugs): `ecdysis` (**the next one** — Jan 23, 2027; $115/$75, RSVP not open until Stripe links exist), `creative-day` (**PAST** — Dec 19, retired 2026-12-27), `the-statement` (**PAST** — Nov 14, retired 2026-11-16), `the-pink-issue`
   (**PAST** — Sept 19, retired), `studio-sets-social` (**PAST** — Aug 29, retired to a recap page), `the-creative-collective`
   (**CANCELLED** — pages kept as cancellation notices), `poolside-summer-social`,
   `artists-and-muses` (legacy redirect stubs → TCC), `modinochi-ii` (**PAST** — June 20 Orange County, retired 2026-10-29).
@@ -207,10 +207,10 @@ Zay earns a share of ticket revenue, so **paid RSVPs are the north-star metric**
   called it "Snakes"; the flyer named it). Sat **Jan 23, 2027, 12–3 PM**, **35 creatives**,
   "Featuring GuViva" = fashion designer label **@guviva.us** (styled looks at a past room); their exact
   role is unconfirmed, so copy only says "featuring". Studio is **@studio__ism**, unnamed on the site
-  (address after RSVP). **No prices given yet**, and no claim that live snakes will be there.
+  (address after RSVP). **Photographers & videographers $115 (20 spots), models $75 (15 spots); live snakes confirmed** (Zay, 2026-12-27).
+  RSVP waits only on Stripe links; cap each link at its spot count.
 - CTAs go to `#subscribe`; `checkout/` is an "RSVP opens soon" panel with the Beehiiv form.
-- **To open RSVP:** add prices (strip, models, FAQ, homepage card, `events/index.html` card, flyer
-  back, checkout + aside), switch `#subscribe` CTAs to checkout, add `offers` to the JSON-LD, restore
+- **To open RSVP:** switch `#subscribe` CTAs to checkout, add `offers` to the JSON-LD, restore
   tier cards + "Before you pay" + "After you RSVP" from `creative-day/checkout/` at `f7b002d`, create
   2 Stripe links redirecting to `events/ecdysis/confirmed/`, repoint Make `5540298` (still Creative Day).
 - Images (`images/events/ecdysis/`): `flyer.jpg` (og:image, events card, spinnable "The Cover", placed
