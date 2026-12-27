@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Snakes — Create &amp; Connect LA · Date Announced Soon</title>
+<meta name="description" content="The next Create &amp; Connect room: models, photographers and videographers in a multi-set Los Angeles studio with foliage, skylight and Parisian sets. Date announced soon." />
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<meta property="og:title" content="Snakes — Create & Connect LA" />
+<meta property="og:description" content="The next Create &amp; Connect room: models, photographers and videographers in a multi-set Los Angeles studio with foliage, skylight and Parisian sets. Date announced soon." />
+<meta property="og:image" content="https://createconnectla.com/images/events/snakes/share.jpg" />
+<meta property="og:url" content="https://createconnectla.com/events/snakes/" />
+<meta property="og:type" content="event" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0a0a0a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css">
+<noscript><style>.fade-in,.what-to-expect.fade-in>*,.stats.fade-in>*{opacity:1!important;transform:none!important}</style></noscript>
+<style>
+  /* ---- Snakes: accent override, scoped to this event only ----
+     Snake green, matched to the studio's foliage set. Contrast checked:
+     #7fb04f on ink = 7.8:1 (also ink text on a green button),
+     #3f6a25 on cream = 5.6:1 — both pass WCAG AA. */
+  :root {
+    --gold: #7fb04f;
+    --gold-bright: #9fd069;
+    --gold-deep: #3f6a25;
+  }
+  /* The hero photo is bright sand edge to edge, so deepen the scrim. */
+  .event-detail-hero::before {
+    background: linear-gradient(180deg, rgba(10,10,10,0.4) 0%, rgba(10,10,10,0.42) 45%, rgba(10,10,10,0.88) 100%);
+  }
+  .sn-mood { display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:center; }
+  .sn-mood img { display:block; width:100%; height:auto; border-radius:14px; }
+  @media (max-width:800px) { .sn-mood { grid-template-columns:1fr; gap:36px; } }
+  /* The Room: real photos of the studio's sets */
+  .sn-room { display:grid; grid-template-columns:repeat(2,1fr); gap:14px; }
+  .sn-room figure { margin:0; position:relative; border-radius:14px; overflow:hidden; background:var(--ink); aspect-ratio:3/2; }
+  .sn-room img { display:block; width:100%; height:100%; object-fit:cover; }
+  @media (max-width:700px) { .sn-room { grid-template-columns:1fr; } }
+  .sn-room figure::after { content:''; position:absolute; inset:auto 0 0 0; height:38%; background:linear-gradient(0deg,rgba(10,10,10,0.75),rgba(10,10,10,0)); pointer-events:none; }
+  .sn-room figcaption {
+    position:absolute; left:18px; bottom:14px; z-index:1;
+    font-family:'Inter',sans-serif; font-size:11px; font-weight:600;
+    letter-spacing:0.22em; text-transform:uppercase; color:var(--cream);
+    text-shadow:0 1px 8px rgba(0,0,0,0.7);
+  }
+  /* Past-rooms photo strip (From Past Rooms) */
+  .past-rooms-strip { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+  .past-rooms-strip .gallery-cell { aspect-ratio:3/4; height:auto; grid-row:auto; }
+  @media (max-width:700px) { .past-rooms-strip { grid-template-columns:repeat(2,1fr); } }
+</style>
+<!-- Event schema (JSON-LD) goes here once the date is set: Google requires startDate. -->
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "d6cb5e51b2c440719c55f7ca0f3ac260"}'></script><!-- End Cloudflare Web Analytics -->
+</head>
+<body>
+
+<nav class="top">
+  <div class="row">
+    <a href="../../" class="brand">
+      <span class="brand-mark">Create <span class="amp">&amp;</span> Connect</span>
+      <span class="brand-script">los angeles</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="../" class="active">Events</a></li>
+      <li><a href="../../gallery/">Gallery</a></li>
+      <li><a href="../../testimonials/">Testimonials</a></li>
+      <li><a href="../../brands/">Brands</a></li>
+      <li><a href="../../book-a-shoot/">Book a Shoot</a></li>
+      <li><a href="../../about/">About</a></li>
+      <li><a href="../../contact/">Contact</a></li>
+      <li><a href="https://createconnectla.com/events/snakes/checkout/" target="_blank" rel="noopener" class="btn-pill">RSVP <span class="arrow">→</span></a></li>
+    </ul>
+    <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="../">Events</a></li>
+    <li><a href="../../gallery/">Gallery</a></li>
+    <li><a href="../../testimonials/">Testimonials</a></li>
+    <li><a href="../../brands/">Brands</a></li>
+    <li><a href="../../book-a-shoot/">Book a Shoot</a></li>
+    <li><a href="../../about/">About</a></li>
+    <li><a href="../../contact/">Contact</a></li>
+  </ul>
+  <div class="secondary">
+    <a href="https://createconnectla.com/events/snakes/checkout/" target="_blank" rel="noopener">RSVP →</a>
+    <a href="#subscribe">Get the free guide →</a>
+    <a href="https://instagram.com/createconnect.la" target="_blank" rel="noopener">@createconnect.la →</a>
+  </div>
+</div>
+
+<!-- =========== EVENT HERO =========== -->
+<header class="event-detail-hero" style="background-image:url('../../images/events/snakes/hero.jpg');">
+  <div class="container">
+    <div class="eyebrow" style="color:var(--cream);">Next Room · Date Announced Soon · Los Angeles</div>
+    <h1><em style="font-style:italic;color:var(--gold-bright);">Snakes</em></h1>
+    <a href="#subscribe" class="btn-pill lg">Get the date first <span class="arrow">→</span></a>
+  </div>
+</header>
+
+<div class="event-detail-strip">
+  <div class="meta-group">
+    <div class="meta">When<strong>Date announced soon</strong></div>
+    <div class="meta">Where<strong>Multi-set studio, LA (address after RSVP)</strong></div>
+    <div class="meta">Price<strong>Announced with the date</strong></div>
+    <div class="meta">Status<strong class="capacity">RSVP opens soon</strong></div>
+  </div>
+  <a href="#subscribe" class="btn-pill ink">Get the date first <span class="arrow">→</span></a>
+</div>
+
+<!-- =========== THE CONCEPT =========== -->
+<section class="event-section">
+  <div class="container-narrow">
+    <div class="eyebrow">The Concept</div>
+    <h2 class="section-title fade-in" style="margin:18px 0 32px;">Stone, color<br>&amp; overgrowth.</h2>
+    <p class="lede fade-in" style="margin-bottom:32px;">
+      Snakes is our next room: models, photographers and videographers in a Los Angeles
+      studio built like a small ruin, with sand-colored walls, stepped platforms, arches
+      and a garden growing up a painted green wall.
+    </p>
+    <p class="body-serif fade-in">
+      Every doorway frames another set, so one spot on the floor can give you three
+      different backgrounds. The date, times and tickets are announced soon, and the
+      email list hears first.
+    </p>
+    <div class="fade-in" style="text-align:center;margin-top:44px;">
+      <a href="#subscribe" class="btn-pill lg">Get the date first <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- =========== THE ROOM =========== -->
+<section class="event-section cream">
+  <div class="container-narrow">
+    <div class="eyebrow">The Room</div>
+    <h2 class="section-title fade-in" style="margin:18px 0 20px;">One studio.<br>Every set changes color.</h2>
+    <p class="body-serif fade-in" style="margin-bottom:44px;opacity:0.8;">
+      A foliage set, a textured skylight set, a Parisian room, and the platforms and arches
+      that connect them. Colored lights take the same wall from soft daylight tones to deep
+      red and violet.
+    </p>
+    <div class="sn-room fade-in">
+      <figure>
+        <img src="../../images/events/snakes/foliage.jpg" width="1200" height="1020" loading="lazy"
+             alt="Flowers and trailing greenery against a painted green and yellow wall" />
+        <figcaption>The Foliage Set</figcaption>
+      </figure>
+      <figure>
+        <img src="../../images/events/snakes/foliage-red.jpg" width="1200" height="1096" loading="lazy"
+             alt="The foliage set lit in red, magenta and blue" />
+        <figcaption>Foliage, After Dark</figcaption>
+      </figure>
+      <figure>
+        <img src="../../images/events/snakes/parisian-room.jpg" width="1200" height="776" loading="lazy"
+             alt="White paneled room with columns, a burgundy leather armchair, a gold floor mirror and a patterned rug" />
+        <figcaption>The Parisian Set</figcaption>
+      </figure>
+      <figure>
+        <img src="../../images/events/snakes/parisian-red.jpg" width="1200" height="786" loading="lazy"
+             alt="The Parisian set lit in red and pink, with the door between two columns standing open" />
+        <figcaption>Parisian, in Red</figcaption>
+      </figure>
+      <figure>
+        <img src="../../images/events/snakes/skylight.jpg" width="1200" height="867" loading="lazy"
+             alt="Textured plaster room with a glowing skylight, a cut-out window and a row of columns" />
+        <figcaption>The Skylight Set</figcaption>
+      </figure>
+      <figure>
+        <img src="../../images/events/snakes/columns.jpg" width="1200" height="873" loading="lazy"
+             alt="View through ribbed plaster and orange-lit columns toward the arches" />
+        <figcaption>The Columns</figcaption>
+      </figure>
+    </div>
+    <div class="fade-in" style="text-align:center;margin-top:48px;">
+      <a href="#subscribe" class="btn-pill ink lg">Hear when RSVP opens <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- =========== WHAT TO EXPECT =========== -->
+<section class="event-section">
+  <div class="container-narrow">
+    <div class="eyebrow">What to Expect</div>
+    <h2 class="section-title fade-in" style="margin:18px 0 32px;">Built for editorial.</h2>
+    <div class="what-to-expect fade-in">
+      <div class="expect-item">
+        <div class="num">01</div>
+        <h4>Several sets, one studio</h4>
+        <p>Move from flowers to bare plaster to a paneled Parisian room, and leave with images that don't look like they came from one place.</p>
+      </div>
+      <div class="expect-item">
+        <div class="num">02</div>
+        <h4>Color you can switch</h4>
+        <p>The sets are equipped with colored lights. Shoot one look in natural tones, then again in red, magenta or blue.</p>
+      </div>
+      <div class="expect-item">
+        <div class="num">03</div>
+        <h4>Frames inside frames</h4>
+        <p>Doorways, cut-out windows, steps and columns give you layers, height and clean lines for stills and for video.</p>
+      </div>
+      <div class="expect-item">
+        <div class="num">04</div>
+        <h4>Leave with work and people</h4>
+        <p>Portfolio images and footage you'll actually post, plus collaborators you'll book again.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========== THE MOOD (editorial shot in this studio; add photographer credit once confirmed) =========== -->
+<section class="event-section cream">
+  <div class="container-narrow">
+    <div class="sn-mood">
+      <img class="fade-in" src="../../images/events/snakes/editorial.jpg" width="1320" height="1630" loading="lazy"
+           alt="Three models in black and white editorial looks posed on the studio's sand-colored platforms and in its window" />
+      <div>
+        <div class="eyebrow">The Mood</div>
+        <h2 class="section-title fade-in" style="margin:18px 0 24px;">Come with<br>a strong look.</h2>
+        <p class="body-serif fade-in" style="margin-bottom:18px;">
+          Sand walls are a quiet background, so shape, shine and contrast do the work.
+          Sharp tailoring, high-gloss texture and graphic prints all hold up here.
+        </p>
+        <p class="body-serif fade-in" style="font-size:15px;opacity:0.7;">
+          Reference editorial made in this studio, not at a Create &amp; Connect event.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========== MODEL CALLOUT =========== -->
+<section class="event-section tight">
+  <div class="container-narrow" style="text-align:center;">
+    <div class="eyebrow">For Models</div>
+    <h3 class="sub fade-in" style="margin:14px 0 20px;">Models have their own ticket.</h3>
+    <p class="body-serif fade-in" style="margin-bottom:32px;max-width:560px;margin-left:auto;margin-right:auto;">
+      Start planning two to four looks now. Pricing and spots are announced with the
+      date, and the list hears before anyone else.
+    </p>
+    <a href="#subscribe" class="btn-pill">Tell me when it opens <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<!-- =========== BRANDS / SPONSORS / VENDORS =========== -->
+<section class="event-section cream">
+  <div class="container-narrow" style="text-align:center;">
+    <div class="eyebrow">Partner With Us</div>
+    <h2 class="section-title fade-in" style="margin:18px 0 24px;">Brands, sponsors<br>&amp; vendors.</h2>
+    <p class="body-serif fade-in" style="margin-bottom:32px;max-width:620px;margin-left:auto;margin-right:auto;">
+      Snakes is built to be sponsored, activated, and seen. If you're a brand,
+      sponsor, or vendor who wants a presence at the event — a booth, an activation, product
+      placement, or content — let's build it together.
+    </p>
+    <a href="../../brands/inquire/" class="btn-pill ink">Inquire to partner <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<!-- =========== FROM PAST ROOMS (real quotes, copied verbatim from testimonials/) =========== -->
+<section class="event-section">
+  <div class="container-narrow">
+    <div class="eyebrow">From Past Rooms</div>
+    <h2 class="section-title fade-in" style="margin:18px 0 32px;">What the room<br>says after.</h2>
+    <!-- Real images made in past rooms (visual social proof, Baymard). Links go to each room's gallery. -->
+    <div class="past-rooms-strip fade-in">
+      <a class="gallery-cell" href="../../gallery/#poolside" data-label="Poolside" aria-label="Model posing on the rock waterfall at the Poolside Summer Social" style="background-image:url('../../images/gallery/poolside/06.jpg');"></a>
+      <a class="gallery-cell" href="../../gallery/#studiosets" data-label="Studio Sets" aria-label="Model in the orange bubble room at Studio Sets Social" style="background-image:url('../../images/gallery/studiosets/02.jpg');"></a>
+      <a class="gallery-cell" href="../../gallery/#pinkissue" data-label="Pink Issue" aria-label="Model in a pink floral dress on a retro phone, kneeling by an old TV" style="background-image:url('../../images/gallery/pinkissue/02.jpg');"></a>
+      <a class="gallery-cell" href="../../gallery/#beverlyhills" data-label="Beverly Hills" aria-label="Model in a gold gown against carved wood at the Beverly Hills Mansion" style="background-image:url('../../images/gallery/beverlyhills/04.jpg');"></a>
+    </div>
+    <p class="body-serif fade-in" style="text-align:center;opacity:0.75;margin:14px 0 48px;font-size:15px;">Shot in our rooms. <a href="../../gallery/" style="color:var(--gold);">See every gallery →</a></p>
+    <div class="testimonial-grid">
+      <article class="testimonial-card fade-in">
+        <div class="quote-mark">"</div>
+        <blockquote>Thank you for the awesome event! It was incredible and everything was professionally organized — and we got awesome pictures!</blockquote>
+        <div class="attribution">
+          <div class="avatar">V</div>
+          <div>
+            <div class="who">@vita_passion</div>
+            <div class="role">Model · Blue Room</div>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card fade-in">
+        <div class="quote-mark">"</div>
+        <blockquote>This was such a great experience! Great group, so courteous, and I learnt new tips from other great photographers. The organizer is amazing!</blockquote>
+        <div class="attribution">
+          <div class="avatar">Y</div>
+          <div>
+            <div class="who">@yojalmaphotography</div>
+            <div class="role">Photographer</div>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card fade-in">
+        <div class="quote-mark">"</div>
+        <blockquote>Was an amazing experience as always! Looking forward to the next one.</blockquote>
+        <div class="attribution">
+          <div class="avatar">D</div>
+          <div>
+            <div class="who">@dr.aniqajahaan</div>
+            <div class="role">Returning Model</div>
+          </div>
+        </div>
+      </article>
+      <article class="testimonial-card fade-in">
+        <div class="quote-mark">"</div>
+        <blockquote>Wow — what an amazing experience! … Shoutout to @createconnect.la, this just elevated our work to a whole other level.</blockquote>
+        <div class="attribution">
+          <div class="avatar">S</div>
+          <div>
+            <div class="who">@stephan_24.inc</div>
+            <div class="role">Photographer</div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div style="text-align:center;margin-top:40px;">
+      <a href="#subscribe" class="btn-pill">Get the date first <span class="arrow">→</span></a>
+      <p style="margin-top:18px;font-size:13px;"><a href="../../testimonials/" style="color:var(--gold);">More from past attendees →</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- =========== FAQ =========== -->
+<section class="event-section cream">
+  <div class="container-narrow">
+    <div class="eyebrow">Before You RSVP</div>
+    <h2 class="section-title fade-in" style="margin:18px 0 32px;">Questions, answered.</h2>
+    <div class="faq fade-in">
+      <details class="faq-item">
+        <summary>When is it?</summary>
+        <p>The date is being locked in now. Join the email list below and you'll hear as soon as it's announced.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How much is it, and when can I RSVP?</summary>
+        <p>Pricing and the number of spots are announced together with the date, and RSVP opens then through our secure checkout.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Who is it for?</summary>
+        <p>Models, photographers and videographers.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Where is it?</summary>
+        <p>A private multi-set studio in Los Angeles. The exact studio, address and parking instructions go to confirmed attendees by email before event day.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What should I bring?</summary>
+        <p>Photographers and videographers: your camera and lenses. Models: 2–4 looks. Any extra styling notes will be shared when RSVP opens.</p>
+      </details>
+      <details class="faq-item">
+        <summary>How do I get final images?</summary>
+        <p>Photographers and videographers keep their files. Most share previews within 48 hours and edited galleries within 2 weeks. Models can DM photographers directly to license or use specific frames.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- =========== FINAL CTA =========== -->
+<section class="cta-band">
+  <div class="container-narrow">
+    <h2>Snakes.<br>Date announced soon.</h2>
+    <a href="#subscribe" class="btn-pill ink lg">Get the date first <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<!-- =========== EMAIL CAPTURE =========== -->
+<section class="email-capture" id="subscribe">
+  <div class="container-narrow">
+    <div class="eyebrow">Snakes · Date announced soon</div>
+    <h2 class="section-title">Get the date<br><em style="font-family:'Cormorant Garamond';color:var(--gold);">before everyone</em> else.</h2>
+    <p class="body-serif">
+      Join the list and we’ll email you when the date and RSVP go live, plus our free guide on how to prepare for a Create &amp; Connect editorial event.
+    </p>
+    <div class="email-embed">
+      <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="e0353720-9779-4e4e-95bb-e47ae062e4ae"></script>
+    </div>
+    <div class="email-meta">600+ creatives have been in our rooms · No spam · Unsubscribe anytime</div>
+  </div>
+</section>
+
+<!-- =========== FOOTER =========== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <span class="brand-mark">Create <span class="amp">&amp;</span> Connect</span>
+        <span class="brand-script">los angeles</span>
+        <p>Where creatives turn portfolios into art.</p>
+      </div>
+      <div class="footer-col">
+        <h4>The Community</h4>
+        <ul>
+          <li><a href="../">Events</a></li>
+          <li><a href="../../gallery/">Gallery</a></li>
+          <li><a href="../../testimonials/">Testimonials</a></li>
+          <li><a href="../../about/">About</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Partner</h4>
+        <ul>
+          <li><a href="../../brands/">Brands</a></li>
+          <li><a href="https://createconnectla.com/events/snakes/checkout/" target="_blank" rel="noopener">RSVP</a></li>
+          <li><a href="../../contact/">Contact</a></li>
+          <li><a href="../../venues/">Venues</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://instagram.com/createconnect.la" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="mailto:hello@createconnectla.com">hello@createconnectla.com</a></li>
+          <li><a href="#subscribe">Newsletter</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-base">
+      <span>© 2026 Create &amp; Connect LA · Los Angeles</span>
+      <span><a href="https://createconnectla.com/privacy/">Privacy</a> · <a href="https://createconnectla.com/terms/">Terms</a></span>
+      <span>Curated by <a href="https://instagram.com/natguerrero__" target="_blank" rel="noopener">@natguerrero__</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+
+  const hamburger = document.querySelector('.hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamburger?.addEventListener('click', () => {
+    const open = hamburger.classList.toggle('open');
+    mobileMenu.classList.toggle('open', open);
+    document.body.style.overflow = open ? 'hidden' : '';
+    hamburger.setAttribute('aria-expanded', open);
+  });
+  mobileMenu?.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+    hamburger.classList.remove('open');
+    mobileMenu.classList.remove('open');
+    document.body.style.overflow = '';
+  }));
+</script>
+
+<script defer src="../../motion.js"></script>
+
+</body>
+</html>

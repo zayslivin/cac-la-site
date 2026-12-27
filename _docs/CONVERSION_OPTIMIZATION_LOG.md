@@ -14,6 +14,17 @@ data per event plus qualitative feedback.
 
 ---
 
+## 2026-12-27 — Next event announced before its date: capture emails, not payments
+- **Category:** B → D. **Pages:** `events/snakes/` (+ checkout), home hero, events list, all RSVP links.
+- **Problem:** Creative Day (Dec 19) had passed but every RSVP button still sold it. Snakes has no
+  date or price yet, so there is nothing to sell.
+- **Change:** Creative Day retired. All RSVP links go to Snakes, where the CTA is "Get the date first"
+  (Beehiiv form). No invented price, cap or deadline.
+- **Evidence:** No live research done for this change; it follows the existing site patterns.
+- **Tested:** Headless Chromium, 8 pages at 1280 and 390px: no missing images, overflow or JS errors.
+  The Beehiiv form can't load in the sandbox, so check it once live.
+- **Measure:** New Beehiiv subscribers until RSVP opens, then how many become Stripe buyers.
+
 ## 2026-10-29 — Retired the stale Orange County page; content visible without JS
 - **Category:** A → D. **Pages:** `events/modinochi-ii/` (+ checkout), 30 pages with `.fade-in`.
 - **Problem:** A June 20 event page still read "InStock", "8 of 30 remaining", "RSVP closes when
