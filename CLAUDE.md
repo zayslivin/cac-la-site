@@ -202,6 +202,13 @@ Zay earns a share of ticket revenue, so **paid RSVPs are the north-star metric**
   site (it was publicly served until 2026-10-29). The GitHub repo itself is still public.
 
 ## Change log
+### 2026-12-31 — "From Past Rooms" photo strip re-picked (Nat's feedback)
+- Nat rejected `poolside/06`, `studiosets/02` and `pinkissue/02` as "the worst photos" and kept
+  `beverlyhills/04`. Strip on Ecdysis + Creative Day is now `modinochi/02`, `blueroom/03`, `volka/02`,
+  `beverlyhills/04`; The Statement swapped its two rejected ones and kept `casaattar/11`.
+  **Never use the 3 rejected photos as featured images**; future strips start from this set.
+- Homepage mosaic: `poolside/06` → `beverlyhills/09` (tall), `studiosets/02` → `casaattar/11`.
+- All 3 rejected photos remain in their galleries (`poolside/06` + `pinkissue/02` also on their recap pages).
 ### 2026-12-27 — Ecdysis (Jan 23, 2027) added; Creative Day retired
 - New `events/ecdysis/` + `checkout/` + `confirmed/`. **Ecdysis: The Art of Shedding** (Zay first
   called it "Snakes"; the flyer named it). Sat **Jan 23, 2027, 12–3 PM**, **35 creatives**,
