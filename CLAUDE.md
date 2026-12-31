@@ -204,8 +204,8 @@ Zay earns a share of ticket revenue, so **paid RSVPs are the north-star metric**
 ## Change log
 ### 2026-12-31 — Past-rooms strip: Zay's own picks (supersedes the set in the entry below)
 - Strip on Ecdysis, Creative Day and The Statement = `images/past-rooms/` `pink-issue-portrait`
-  (@daryldelrey), `studio-sets-motion` (@daryldelrey), `casa-attar-linen` (@photosby_bui) +
-  `gallery/beverlyhills/04`. **Use these 4 on new event pages.**
+  (@daryldelrey), `studio-sets-motion` (@daryldelrey), `casa-attar-linen` (@photosby_bui),
+  `beverly-hills-gown` (@aureanatphoto; model @tiff.zm, dress @von.vemian). **Use these 4 on new event pages.**
 - Cropped from IG screenshots Zay sent (~1150-1300px wide): fine at strip size, get originals before
   using larger. IG badge/icon on the plain backdrop of `studio-sets-motion` were filled in.
   Not added to the galleries.
