@@ -202,6 +202,13 @@ Zay earns a share of ticket revenue, so **paid RSVPs are the north-star metric**
   site (it was publicly served until 2026-10-29). The GitHub repo itself is still public.
 
 ## Change log
+### 2026-12-31 — Past-rooms strip: Zay's own picks (supersedes the set in the entry below)
+- Strip on Ecdysis, Creative Day and The Statement = `images/past-rooms/` `pink-issue-portrait`
+  (@daryldelrey), `studio-sets-motion` (@daryldelrey), `casa-attar-linen` (@photosby_bui) +
+  `gallery/beverlyhills/04`. **Use these 4 on new event pages.**
+- Cropped from IG screenshots Zay sent (~1150-1300px wide): fine at strip size, get originals before
+  using larger. IG badge/icon on the plain backdrop of `studio-sets-motion` were filled in.
+  Not added to the galleries.
 ### 2026-12-31 — "From Past Rooms" photo strip re-picked (Nat's feedback)
 - Nat rejected `poolside/06`, `studiosets/02` and `pinkissue/02` as "the worst photos" and kept
   `beverlyhills/04`. Strip on Ecdysis + Creative Day is now `modinochi/02`, `blueroom/03`, `volka/02`,
