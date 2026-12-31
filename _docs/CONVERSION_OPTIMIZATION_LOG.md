@@ -207,3 +207,9 @@ data per event plus qualitative feedback.
   Homepage mosaic: `beverlyhills/09` and `casaattar/11` replace `poolside/06` and `studiosets/02`.
 - **Evidence:** curator feedback; no live research done (image swap, same layout).
 - **Expected impact / measure:** small and not isolable; watch Ecdysis Stripe sales overall.
+
+## 2026-12-31 — Past-rooms strip: Zay's picks
+- **Change:** three photos Zay chose from @createconnect.la (Pink Issue, Studio Sets, Casa Attar)
+  replace the ModiNochi, Blue Room and Volka ones on Ecdysis, Creative Day and The Statement.
+- **Evidence:** owner's choice; no live research done (image swap, same layout).
+- **Measure:** not isolable; watch Ecdysis Stripe sales overall.
