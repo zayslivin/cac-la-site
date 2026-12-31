@@ -204,5 +204,6 @@ data per event plus qualitative feedback.
 - **Problem:** Nat (curator) flagged 3 of the 4 strip photos on the Ecdysis page as weak work.
 - **Change:** `modinochi/02`, `blueroom/03`, `volka/02` replace `poolside/06`, `studiosets/02`,
   `pinkissue/02`; `beverlyhills/04` stays. Same fix on the Creative Day and Statement recap pages.
+  Homepage mosaic: `beverlyhills/09` and `casaattar/11` replace `poolside/06` and `studiosets/02`.
 - **Evidence:** curator feedback; no live research done (image swap, same layout).
 - **Expected impact / measure:** small and not isolable; watch Ecdysis Stripe sales overall.
