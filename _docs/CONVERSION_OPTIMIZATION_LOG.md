@@ -211,5 +211,6 @@ data per event plus qualitative feedback.
 ## 2026-12-31 — Past-rooms strip: Zay's picks
 - **Change:** three photos Zay chose from @createconnect.la (Pink Issue, Studio Sets, Casa Attar)
   replace the ModiNochi, Blue Room and Volka ones on Ecdysis, Creative Day and The Statement.
+  Then Nat's rose-gown shot (Beverly Hills) replaced `beverlyhills/04`.
 - **Evidence:** owner's choice; no live research done (image swap, same layout).
 - **Measure:** not isolable; watch Ecdysis Stripe sales overall.
