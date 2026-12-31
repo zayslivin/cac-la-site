@@ -199,3 +199,10 @@ data per event plus qualitative feedback.
 - **Change:** submit now builds a pre-filled `mailto:hello@createconnectla.com` (subject + every field with its label) and opens the visitor's mail app; the card says "One more step — hit send" with an Open email button and the plain address as fallback. Removed dead `handleInquiry` from `brands/` (no form used it).
 - **Tests:** headless Chromium, both forms: correct subject/body, 0 JS errors.
 - **Expected impact / measure:** messages now actually reach hello@ (Gmail). Some visitors won't press send in their mail app — mailto adds a step. Watch hello@ volume; if it stays low, move to a real form backend (Web3Forms/Formspree) that sends without leaving the page.
+
+## 2026-12-31 — Past-rooms photo strip re-picked
+- **Problem:** Nat (curator) flagged 3 of the 4 strip photos on the Ecdysis page as weak work.
+- **Change:** `modinochi/02`, `blueroom/03`, `volka/02` replace `poolside/06`, `studiosets/02`,
+  `pinkissue/02`; `beverlyhills/04` stays. Same fix on the Creative Day and Statement recap pages.
+- **Evidence:** curator feedback; no live research done (image swap, same layout).
+- **Expected impact / measure:** small and not isolable; watch Ecdysis Stripe sales overall.
